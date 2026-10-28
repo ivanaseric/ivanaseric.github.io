@@ -2,6 +2,7 @@
 <link rel="shortcut icon" type="image/png" href="images/favicon.ico"/>
 <html lang="en">
 <head>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ivana Seric</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -9,23 +10,139 @@
     <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-<div class="container container-shadow p-5 mt-3 mb-3">
-    <div class="row">
+<section class="hero">
+    <div id="particles-js"></div>
+    <div class="container text-center">
+        <img src="images/ivana_ai_headshot.png" alt="Portrait of Ivana Seric" class="hero-photo mb-4">
         <h1 class="c-darkred-text">Ivana Seric</h1>
-        <h6>Sr. Product Scientist at <a href="https://teamworks.com/">Teamworks</a></h6>
-        <h6>See my
-            <a href="https://www.linkedin.com/in/ivana-seric-503b4731/" target="_blank">LinkedIn page</a>
-            for more up-to-date information.
-        </h6>
+        <h5 class="hero-subtitle">Sr. Product Scientist at <a href="https://teamworks.com/">Teamworks</a></h5>
+        <p class="hero-tagline">Basketball strategist and data scientist who translates data into insights
+            that help teams win.</p>
+        <div class="hero-links d-flex justify-content-center">
+            <a class="hero-icon-link" href="mailto:ivanaseric@gmail.com" aria-label="Email Ivana Seric">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                    <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/>
+                </svg>
+                <span>Email</span>
+            </a>
+            <a class="hero-icon-link" href="https://www.linkedin.com/in/ivana-seric-503b4731/" target="_blank"
+               aria-label="Ivana Seric's LinkedIn profile">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                </svg>
+                <span>LinkedIn</span>
+            </a>
+        </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">&#8595;</div>
+</section>
+
+<div class="container content-section py-5">
+    <div class="row">
+        <h3 class="c-darkred-text pt-3">Teamworks</h3>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-col-xl-4 g-4 mt-0 justify-content-center">
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Sr. Product Scientist</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Teamworks (formerly Zelus Analytics)<br>
+                            Jul 2022 - Present</h6>
+                        <ul class="card-text">
+                            <li>Leading product development for Teamworks' basketball platform, partnering with
+                                data scientists and engineers from planning through delivery.</li>
+                            <li>Providing domain expertise feedback on play-level models and player evaluation
+                                metrics, plus peer reviews of code and technical writeups.</li>
+                            <li>Leading client calls, communicating product updates and gathering feedback.</li>
+                            <li>Built an interactive dashboard used internally by data scientists and externally
+                                by clients, using Python, JavaScript, and D3.js.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <img src="https://d3js.org/logo.svg" class="card-img-top" style="height: 220px;" alt="D3.js logo.">
+                    <div class="card-body">
+                        <h5 class="card-title">Data Visualization</h5>
+                        <p class="card-text">Data visualization is central to how I communicate insight - a
+                            well-designed visual can answer a question before a single model is built. I build
+                            interactive visualizations with <a href="https://d3js.org/">D3.js</a> to make complex
+                            analyses accessible to technical and non-technical audiences alike. <br>
+                            <a href="data_visualizations.html">See examples on my Data Viz blog</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <img src="images/programming.png" class="card-img-top ratio1x1"
+                         alt="Image with logos of 9 programming languages">
+                    <div class="card-body">
+                        <h5 class="card-title">Programming</h5>
+                        <p class="card-text">Over the course of my career, I've worked extensively across Fortran,
+                            C, C++, MATLAB, R, Python, HTML, CSS, and JavaScript, picking up the tools a given
+                            problem calls for. I continue to build on my front-end expertise, including React.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
     <div class="horizontal-line"></div>
 
     <div class="row">
-        <h3 class="c-darkred-text pt-3">Background &amp; Expertise</h3>
+        <h3 class="c-darkred-text pt-3">Overtime Elite</h3>
         <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-col-xl-4 g-4 mt-0 justify-content-center">
             <div class="col">
-                <div class="card h-100">
+                <div class="card fade-card h-100">
+                    <div class="card-body">
+                        <img src="images/ote_logo.png" alt="Overtime Elite logo" class="employer-logo mb-3">
+                        <h5 class="card-title">Sr. Strategy &amp; Research Specialist</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Overtime Elite, Atlanta, GA<br>
+                            Mar 2021 - Jul 2022</h6>
+                        <ul class="card-text">
+                            <li>Led the Strategy &amp; Research team from the league's launch, owning strategic
+                                planning, scheduling, facility planning, sports technology decisions, and
+                                staffing.</li>
+                            <li>Built data collection, modeling, and reporting pipelines for motion data, shooting
+                                data, game stats, and evaluations that coaches used to adjust player development
+                                drills.</li>
+                            <li>Collaborated with recruiting, coaching, player development, and health &amp;
+                                performance teams on data-driven player development reports and improvement
+                                goals.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="horizontal-line"></div>
+
+    <div class="row">
+        <h3 class="c-darkred-text pt-3">Philadelphia 76ers</h3>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-col-xl-4 g-4 mt-0 justify-content-center">
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <div class="card-body">
+                        <img src="images/76ers_logo.svg" alt="Philadelphia 76ers logo" class="employer-logo mb-3">
+                        <h5 class="card-title">Data Scientist / Senior Researcher</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Philadelphia 76ers, Camden, NJ<br>
+                            Aug 2017 - Mar 2021</h6>
+                        <ul class="card-text">
+                            <li>Delivered data-driven strategic recommendations to basketball operations,
+                                coaching, scouting, and sports science staff using data modeling and machine
+                                learning.</li>
+                            <li>Built models and visualizations and communicated results to non-technical
+                                audiences.</li>
+                            <li>Created workflows for automating reporting processes.</li>
+                            <li>Served as a Summer League assistant coach (2018, 2019).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card fade-card h-100">
                     <iframe class="card-img-top" height="220"
                             src="https://www.youtube.com/embed/MpLHMKTolVw?si=HsoUTrbpDHVavw72"
                             title="YouTube video player" frameborder="0"
@@ -41,22 +158,33 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <div class="horizontal-line"></div>
+
+    <div class="row">
+        <h3 class="c-darkred-text pt-3">Ph.D., Mathematical Sciences</h3>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-col-xl-4 g-4 mt-0 justify-content-center">
             <div class="col">
-                <div class="card h-100">
-                    <img src="https://d3js.org/logo.svg" class="card-img-top" style="height: 220px;" alt="D3.js logo.">
+                <div class="card fade-card h-100">
+                    <img src="images/NJIT_Logo.JPG" class="card-img-top"
+                         style="width: 100%; padding: 1.5rem; box-sizing: border-box; background-color: #fff;"
+                         alt="NJIT logo">
                     <div class="card-body">
-                        <h5 class="card-title">Data Visualization</h5>
-                        <p class="card-text">Data visualization is central to how I communicate insight — a
-                            well-designed visual can answer a question before a single model is built. I build
-                            interactive visualizations with <a href="https://d3js.org/">D3.js</a> to make complex
-                            analyses accessible to technical and non-technical audiences alike. <br>
-                            <a href="data_visualizations.html">See examples on my Data Viz blog</a>
+                        <h5 class="card-title">Ph.D. Mathematical Sciences: Applied Mathematics</h5>
+                        <p class="card-text">New Jersey Institute of Technology, Newark, NJ<br>
+                            Thesis:
+                            <a href="https://digitalcommons.njit.edu/dissertations/40/">
+                                Direct computations of Marangoni-induced flows and contact line
+                                dynamics using a volume of fluid method in 3D
+                            </a>
                         </p>
                     </div>
                 </div>
             </div>
             <div class="col">
-                <div class="card h-100">
+                <div class="card fade-card h-100">
                     <iframe class="card-img-top" height="220"
                             src="https://www.youtube.com/embed/zKPJI_O1S5U?si=QRlgapCNQkKbpkLc"
                             title="YouTube video player" frameborder="0"
@@ -72,33 +200,46 @@
                 </div>
             </div>
             <div class="col">
-                <div class="card h-100">
+                <div class="card fade-card h-100">
                     <img src="images/ferrofluid.jpg" class="card-img-top"
                          alt="An image of a ferrofluid with pointy surface.">
                     <div class="card-body">
                         <h5 class="card-title">Mathematical Modeling</h5>
                         <p class="card-text">I have a strong foundation in building models grounded in first
                             principles. My doctoral research examined ferrofluid behavior through a reduced-order
-                            model coupling fluid dynamics with magnetic fields — work with potential applications
+                            model coupling fluid dynamics with magnetic fields with potential applications
                             in medicine and imaging.
                         </p>
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <div class="horizontal-line"></div>
+
+    <div class="row">
+        <h3 class="c-darkred-text pt-3">B.S., Mathematical Sciences</h3>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-col-xl-4 g-4 mt-0 justify-content-center">
             <div class="col">
-                <div class="card h-100">
-                    <img src="images/programming.png" class="card-img-top ratio1x1"
-                         alt="Image with logos of 9 programming languages">
+                <div class="card fade-card h-100">
+                    <img src="images/NJIT_Logo.JPG" class="card-img-top"
+                         style="width: 100%; padding: 1.5rem; box-sizing: border-box; background-color: #fff;"
+                         alt="NJIT logo">
                     <div class="card-body">
-                        <h5 class="card-title">Programming</h5>
-                        <p class="card-text">Over the course of my career, I've worked extensively across Fortran,
-                            C, C++, MATLAB, R, Python, HTML, CSS, and JavaScript, picking up the tools a given
-                            problem calls for. I continue to build on my front-end expertise, including React.</p>
+                        <h5 class="card-title">B.S. Mathematical Sciences: Applied Mathematics</h5>
+                        <p class="card-text">New Jersey Institute of Technology, Newark, NJ<br>
+                            Concentration: Applied mathematics<br>
+                            Capstone project:
+                            <a href="https://web.njit.edu/%7Ekondic/thin_films/SIURO_2012_lc.pdf">
+                                Instability of gravity-driven flow of liquid crystal films
+                            </a>
+                        </p>
                     </div>
                 </div>
             </div>
             <div class="col">
-                <div class="card h-100">
+                <div class="card fade-card h-100">
                     <img src="images/njit_wbb.jpg" class="card-img-top ratio1x1"
                          alt="Image with logos of 9 programming languages">
                     <div class="card-body">
@@ -111,56 +252,96 @@
                     </div>
                 </div>
             </div>
-            <!--            <div class="col">-->
-            <!--                <div class="card h-100">-->
-            <!--                    <img src="/images/cycling-math.png" class="card-img-top ratio1x1"-->
-            <!--                         alt="Cycling Math logo">-->
-            <!--                    <div class="card-body">-->
-            <!--                        <h5 class="card-title">Cycling</h5>-->
-            <!--                        <p class="card-text">Being an athlete my whole life, I have an urge to continue competing in-->
-            <!--                            sports. In the last few years, I took up amateur bike racing. I race with team-->
-            <!--                            <a href="https://www.instagram.com/velojawn_racing/?hl=en" target="_blank">VeloJawn</a> in-->
-            <!--                            Philadelphia. Training for bike races includes some science and data analysis, which is an-->
-            <!--                            additional reason why I enjoy it so much!-->
-            <!--                    </div>-->
-            <!--                </div>-->
-            <!--            </div>-->
         </div>
     </div>
 
     <div class="horizontal-line"></div>
 
-    <div class="row p-4 align-items-end">
-        <div class="col-md-8">
-            <div class="education">
-                <h3 class="c-darkred-text"> Education </h3>
-                <p>
-                    Ph.D. Mathematical Sciences: Applied Mathematics<br>
-                    New Jersey Institute of Technology <br>
-                    Thesis:
-                    <a href="https://digitalcommons.njit.edu/dissertations/40/">
-                        Direct computations of Marangoni-induced flows and contact line
-                        dynamics using a volume of fluid method in 3D
-                    </a><br>
-
-
-                    <br> B.S. Mathematical Sciences: Applied Mathematics<br>
-                    New Jersey Institute of Technology<br>
-                    Concentration: Applied mathematics <br>
-                    Capstone project:
-                    <a href="https://web.njit.edu/%7Ekondic/thin_films/SIURO_2012_lc.pdf">
-                        Instability of gravity-driven flow of liquid crystal films
-                    </a>
-                </p>
+    <div class="row">
+        <h3 class="c-darkred-text pt-3">Core Strengths</h3>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-col-xl-4 g-4 mt-0 justify-content-center">
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Leadership &amp; Strategy</h5>
+                        <ul class="card-text">
+                            <li>Led the Strategy &amp; Research team at Overtime Elite, owning strategic planning
+                                from the league's launch, scheduling, facility planning, sports tech decisions,
+                                and staffing.
+                            </li>
+                            <li>Guided product development for the basketball platform at Teamworks, partnering
+                                with data scientists and engineers through planning, development, and delivery.
+                            </li>
+                            <li>Provided domain expertise feedback on play-level models and player evaluation
+                                metrics, plus peer reviews of code and technical writeups.
+                            </li>
+                            <li>Led client calls at Teamworks, communicating product updates and gathering
+                                feedback.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Basketball Operations &amp; Player Development</h5>
+                        <ul class="card-text">
+                            <li>At Overtime Elite, built data collection, modeling, and reporting pipelines for
+                                motion data, shooting data, game stats, and evaluations that coaches used to
+                                adjust player development drills.
+                            </li>
+                            <li>Collaborated with recruiting, coaching, player development, and health &amp;
+                                performance teams on data-driven player development reports and improvement
+                                goals.
+                            </li>
+                            <li>At the 76ers, provided strategic recommendations to coaches, sports science, and
+                                scouting staff using data modeling and machine learning.
+                            </li>
+                            <li>Summer league assistant coach, Philadelphia 76ers (2018, 2019).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card fade-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Cross-Functional Communication</h5>
+                        <ul class="card-text">
+                            <li>At the 76ers, built models and visualizations and communicated results to
+                                non-technical audiences.
+                            </li>
+                            <li>Created workflows for automating reporting processes.</li>
+                            <li>Built an interactive dashboard at Teamworks used internally by data scientists and
+                                externally by clients, built with Python, JavaScript, and D3.js.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="col-md-4">
-            <img class="img-fluid" src="images/NJIT.jpg" alt="NJIT logo"/>
-        </div>
+    </div>
+
+    <div class="horizontal-line"></div>
+
+    <div class="row">
+        <h3 class="c-darkred-text pt-3">Basketball &amp; Awards</h3>
+        <ul class="awards-list">
+            <li>Croatian National Team, U16 and U18</li>
+            <li>New Jersey Institute of Technology (D1), Great West Conference Honorable Mention</li>
+            <li>Great West Conference All-Academic Team</li>
+            <li>NJIT College of Science and Liberal Arts: Rising Star Alumna</li>
+            <li>NJIT Graduate Student Research Day: Best poster presentation, Department of Mathematical
+                Sciences
+            </li>
+            <li>NJIT College of Science and Liberal Arts: Outstanding Graduate Student</li>
+        </ul>
     </div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="static/js/particles-config.js"></script>
 </body>
 </html>
